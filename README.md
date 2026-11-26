@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23454958.svg)](https://doi.org/10.5281/zenodo.23454958)
 
+[Preprint and citation](https://doi.org/10.5281/zenodo.23454958) · [Open the interactive demonstration](https://matthew-kiriakov.github.io/selection-procedure-portability/spp-interactive.html)
+
 Cite as: Kiriakov, M. (2026). Selection Procedure Portability: three readings of one out-of-sample step (Version v2). Zenodo. https://doi.org/10.5281/zenodo.23454958
 
 Matvey Kiriakov
@@ -12,7 +14,7 @@ Selection Procedure Portability (SPP) reads one out-of-sample step of a selectio
 
 The paper is [Selection Procedure Portability](Selection%20Procedure%20Portability.md). Version v2 is the citation above. Version v1 keeps the earlier title: https://doi.org/10.5281/zenodo.23324761
 
-[spp-interactive.html](spp-interactive.html) is a one-file toy of the sign and the slice. Open the file itself. GitHub's preview will not run it. The cutoffs on its cards are illustrative, not the paper's.
+The [interactive demonstration](https://matthew-kiriakov.github.io/selection-procedure-portability/spp-interactive.html) lets you vary the test-period level and compare the sign with the position of the frozen slice. The cutoffs shown are illustrative. You can also download [the standalone HTML file](spp-interactive.html) to run it locally.
 
 On the testbed, how often the sign agrees with the preset ordering depends on how strong the test period is. The trade-count-matched place of the frozen slice depends on it much less:
 

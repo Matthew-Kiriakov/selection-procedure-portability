@@ -1,2 +1,3 @@
 numpy
 matplotlib  # only for scripts/spp_plot_article.py
+pandas

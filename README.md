@@ -1,24 +1,24 @@
-# Selection Procedure Portability
+# Selection Procedure Portability · v3
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23454958.svg)](https://doi.org/10.5281/zenodo.23454958)
+[Zenodo v3](https://doi.org/10.5281/zenodo.25721526) · [English PDF](https://zenodo.org/records/25721526/files/SPP-v3-en.pdf) · [Supplement ZIP](https://zenodo.org/records/25721526/files/Supplement.zip) · [Interactive simulation](https://matthew-kiriakov.github.io/selection-procedure-portability/spp-interactive.html) · [Explore 37 windows](https://matthew-kiriakov.github.io/selection-procedure-portability/history.html)
 
-[Preprint and citation](https://doi.org/10.5281/zenodo.23454958) · [Open the interactive demonstration](https://matthew-kiriakov.github.io/selection-procedure-portability/spp-interactive.html)
+Kiriakov, M. (2026). *Selection Procedure Portability: three readings of one out-of-sample step* (v3). Zenodo. [10.5281/zenodo.25721526](https://doi.org/10.5281/zenodo.25721526)
 
-Cite as: Kiriakov, M. (2026). Selection Procedure Portability: three readings of one out-of-sample step (Version v2). Zenodo. https://doi.org/10.5281/zenodo.23454958
+The supplement contains 107,746 paired candidate records. Each of the 37 primary windows contributes one row to the main table. The other 52 rows are sensitivity checks.
 
-Matvey Kiriakov
+Version 3 supersedes the historical examples in versions 1 and 2. We exclude the third A1 pair because fixed settings changed. The previous B batch calculation could use future exits when allocating slots. We withdraw those B results and replace them with event-driven estimates. The new C examples are retrospective.
 
-Walk-forward validation usually checks the sign of the selected strategy's out-of-sample P&L. That one number mixes two facts: how the test period treated the whole candidate set, and whether the selection's advantage survived. It can be wrong in either direction. This repository shows it on a simulation testbed where the answer is known in advance, and provides a small library to read the same step on a table you already have.
+The primary series comprises 5 index, 12 perpetual and 20 futures windows. The 52 sensitivity rows reuse histories. The matched readings preserve selection and rank within training-count bins. A uses budget multiples only as an auxiliary scale. B retains money amounts. C measures stop-distance multiples. Cross-system comparisons use dimensionless statistics. The historical examples establish no trading threshold.
 
-Selection Procedure Portability (SPP) reads one out-of-sample step of a selection rule: the sum of the candidate that was frozen in-sample, and where that slice sits in the candidate set. A comparison with candidates of the same trade count sits beside the sum. It does not replace the sum.
+Earlier releases for provenance only · [v1](https://doi.org/10.5281/zenodo.23324761) · [v2](https://doi.org/10.5281/zenodo.23454958).
 
-The paper is [Selection Procedure Portability](Selection%20Procedure%20Portability.md). Version v2 is the citation above. Version v1 keeps the earlier title: https://doi.org/10.5281/zenodo.23324761
+[English paper](Selection%20Procedure%20Portability.md) · [Краткая русская редакция](Selection%20Procedure%20Portability.ru.md) · [Simulation](spp-interactive.html) · [Window tables](Supplement/Window_tables.md) · [Primary CSV](Supplement/historical/primary37.csv)
 
-The [interactive demonstration](https://matthew-kiriakov.github.io/selection-procedure-portability/spp-interactive.html) lets you vary the test-period level and compare the sign with the position of the frozen slice. The cutoffs shown are illustrative. You can also download [the standalone HTML file](spp-interactive.html) to run it locally.
+Download [the window explorer](history.html) and open it locally. On GitHub Pages use [the hosted explorer](https://matthew-kiriakov.github.io/selection-procedure-portability/history.html).
 
-On the testbed, how often the sign agrees with the preset ordering depends on how strong the test period is. The trade-count-matched place of the frozen slice depends on it much less:
+## Reproduce the results
 
-![Share of replicates in which the reading matched the preset ordering, as a function of OOS period level.](figures/spp_level_curves.png)
+Install dependencies with `pip install -r requirements.txt`. From the project root run `python Supplement/historical/reproduce.py` to rebuild the 89 rows in results.csv. See [the supplement](Supplement/README.md) for units, calendar conventions and simulation order. For replication use its frozen code. The scripts directory at the root retains the original demonstration library.
 
 ## Read a table
 
@@ -58,14 +58,6 @@ The champion is in the red, so the usual walk-forward sign is a minus. The froze
 
 `train_score`, `test_values` and `trade_count` must be the same length and the same row order. Details are in [scripts/spp/README.md](scripts/spp/README.md).
 
-## Reproduce the testbed
-
-From the repository root, run the commands in Appendix C of the paper, except `spp_live_table.py` and `spp_build_article.py`. Those two are not in this repository: the historical matrices are not published.
-
-Run them strictly in that order. Later scripts read files that earlier ones write (for example `spp_ribbon_study.py` needs the thresholds from `spp_worlds_study.py`), so a script run alone on a fresh clone fails with a missing-file error.
-
-Install the requirements with `pip install -r requirements.txt`. The studies need NumPy; regenerating the figures also needs matplotlib, after `spp_baseline_study.py` has written its results.
-
 ## License
 
-The paper and figures are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse with attribution. The code in `scripts/` is [MIT](LICENSE).
+The [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) grant for Zenodo v3 covers only the English article `SPP-v3-en.pdf`. It excludes `Supplement.zip` and `CHANGELOG.md`. The repository’s [MIT license](LICENSE) covers `scripts/`. Separate licenses remain in effect.

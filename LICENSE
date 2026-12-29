@@ -1,9 +1,9 @@
-This repository uses two licenses.
-
-The paper `Selection Procedure Portability.md` and the files in `figures/`
-are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
-You may share and adapt them if you give appropriate credit. The legal text is at
+The CC BY 4.0 grant for Zenodo v3 applies only to the English article
+SPP-v3-en.pdf at https://doi.org/10.5281/zenodo.25721526.
 https://creativecommons.org/licenses/by/4.0/legalcode
+
+This grant excludes Supplement.zip, the extracted Supplement/ directory,
+CHANGELOG.md and other files. Any separate or earlier licenses remain in effect.
 
 The software in `scripts/` is licensed under the MIT License below.
 

@@ -144,13 +144,13 @@ footer .links a{text-decoration:none}
 }
 </style>
 </head>
-<body>
+<body><div style="padding:12px;text-align:center;background:#eef5f5;color:#134556">SPP v3 · <a href="history.html">37 windows / 37 окон</a> · <a href="https://doi.org/10.5281/zenodo.25721526">Zenodo v3</a></div>
 
 <div class="top">
   <div class="wrap">
     <div class="title">Selection Procedure Portability<span data-i18n="top_sub"></span></div>
     <div class="right">
-      <a href="https://doi.org/10.5281/zenodo.23454958" target="_blank" rel="noopener" data-i18n="l_paper"></a>
+      <a href="https://doi.org/10.5281/zenodo.25721526" target="_blank" rel="noopener" data-i18n="l_paper"></a>
       <a href="https://github.com/Matthew-Kiriakov/selection-procedure-portability" target="_blank" rel="noopener" data-i18n="l_code"></a>
       <div class="lang"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
     </div>
@@ -284,10 +284,10 @@ footer .links a{text-decoration:none}
     </div>
     <div>
       <h3 data-i18n="ci_h"></h3>
-      <div class="cite">Kiriakov, M. (2026). Selection Procedure Portability: three readings of one out-of-sample step (Version v2). Zenodo. https://doi.org/10.5281/zenodo.23454958</div>
+      <div class="cite">Kiriakov, M. (2026). Selection Procedure Portability: three readings of one out-of-sample step (Version v3). Zenodo. https://doi.org/10.5281/zenodo.25721526</div>
       <p class="cite-note" data-i18n="ci_note"></p>
       <div class="links">
-        <a class="btn" href="https://doi.org/10.5281/zenodo.23454958" target="_blank" rel="noopener" data-i18n="l_paper"></a>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25721526" target="_blank" rel="noopener" data-i18n="l_paper"></a>
         <a class="btn" href="https://github.com/Matthew-Kiriakov/selection-procedure-portability" target="_blank" rel="noopener" data-i18n="l_code"></a>
       </div>
     </div>
@@ -300,8 +300,8 @@ footer .links a{text-decoration:none}
 /* ───────────── i18n ───────────── */
 const I18N = {
 en: {
-  top_sub:"an interactive note", l_paper:"Paper ↗", l_code:"Code ↗",
-  byline:"<b>Matvey Kiriakov</b> · working paper, revised October 2026",
+  top_sub:"an interactive note", l_paper:"Paper v3 ↗", l_code:"Code ↗",
+  byline:"<b>Matvey Kiriakov</b> · working paper, v3, December 2026",
   h1:"Selection Procedure Portability: <em>three readings of one out-of-sample step</em>",
   lede:"A walk-forward step usually looks at one sign: did the chosen candidate make money on the next period? That sign mixes two facts, how the period treated everyone and whether the selection's advantage survived. It can be wrong in either direction. The place of the frozen slice is a second reading. It does not replace the sum.",
   ro_level:"Period level", ro_auto:"auto", lvl_strong:"strong", lvl_weak:"weak", lvl_flat:"flat",
@@ -351,11 +351,11 @@ en: {
   ab_h:"About this page",
   ab_p:"The testbed here is a toy in the spirit of the paper's: 2,500 candidates in 50 clusters, ±1 trade outcomes, the period level entering the P&L through trade count. It runs in your browser. Verdict thresholds are illustrative, not the paper's calibration. The paper has the full testbed, historical windows and a small NumPy library to read your own matrix.",
   ci_h:"Cite",
-  ci_note:"The citation above is version v2, deposited 18 October 2026. Version v1, 11 October 2026, keeps the earlier title: https://doi.org/10.5281/zenodo.23324761"
+  ci_note:"Version 3, published 28 December 2026, supersedes the historical examples in v1 and v2."
 },
 ru: {
-  top_sub:"интерактивная заметка", l_paper:"Статья ↗", l_code:"Код ↗",
-  byline:"<b>Matvey Kiriakov</b> · working paper, редакция октября 2026",
+  top_sub:"интерактивная заметка", l_paper:"Статья v3 ↗", l_code:"Код ↗",
+  byline:"<b>Matvey Kiriakov</b> · working paper, v3, декабрь 2026",
   h1:"Переносимость процедуры отбора: <em>три чтения одного шага на проверке</em>",
   lede:"Шаг walk-forward обычно смотрит на один знак: заработал ли выбранный кандидат на следующем периоде? Этот знак смешивает два факта: как период обошёлся со всеми и сохранилось ли преимущество отбора. Ошибиться он может в обе стороны. Место замороженного среза — второе чтение. Оно не заменяет сумму.",
   ro_level:"Уровень периода", ro_auto:"авто", lvl_strong:"сильный", lvl_weak:"слабый", lvl_flat:"ровный",
@@ -405,7 +405,7 @@ ru: {
   ab_h:"Об этой странице",
   ab_p:"Стенд здесь — игрушка в духе стенда из статьи: 2 500 кандидатов в 50 кластерах, исходы сделок ±1, уровень периода входит в P&L через число сделок. Всё считается в браузере. Пороги вердикта иллюстративные, не калибровка статьи. В статье — полный стенд, исторические окна и небольшая библиотека на NumPy, чтобы прочитать свою матрицу.",
   ci_h:"Цитировать",
-  ci_note:"Цитата выше — версия v2, депозит 18 октября 2026. Версия v1, 11 октября 2026, хранит прежнее название: https://doi.org/10.5281/zenodo.23324761"
+  ci_note:"Версия v3 от 28 декабря 2026 года заменяет исторические примеры v1 и v2."
 }};
 let LANG = localStorage.getItem("spp_lang") || ((navigator.language || "").toLowerCase().startsWith("ru") ? "ru" : "en");
 function t(k, vars){

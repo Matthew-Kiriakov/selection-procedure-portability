@@ -1,0 +1,145 @@
+{
+ "n_perm": 100,
+ "alpha": 0.05,
+ "mode": "cluster",
+ "rows": {
+  "2": {
+   "nullM": {
+    "n": 40,
+    "up_place": 0,
+    "up_ic_m": 0,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   },
+   "nullS": {
+    "n": 40,
+    "up_place": 0,
+    "up_ic_m": 0,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   },
+   "order": {
+    "n": 30,
+    "up_place": 0,
+    "up_ic_m": 0,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   }
+  },
+  "5": {
+   "nullM": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 4,
+    "dn_place": 0,
+    "dn_ic_m": 3
+   },
+   "nullS": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 1,
+    "dn_place": 0,
+    "dn_ic_m": 1
+   },
+   "order": {
+    "n": 30,
+    "up_place": 2,
+    "up_ic_m": 11,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   }
+  },
+  "10": {
+   "nullM": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 2,
+    "dn_place": 3,
+    "dn_ic_m": 1
+   },
+   "nullS": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 1,
+    "dn_place": 1,
+    "dn_ic_m": 1
+   },
+   "order": {
+    "n": 30,
+    "up_place": 5,
+    "up_ic_m": 15,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   }
+  },
+  "25": {
+   "nullM": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 4,
+    "dn_place": 2,
+    "dn_ic_m": 2
+   },
+   "nullS": {
+    "n": 40,
+    "up_place": 0,
+    "up_ic_m": 2,
+    "dn_place": 0,
+    "dn_ic_m": 3
+   },
+   "order": {
+    "n": 30,
+    "up_place": 20,
+    "up_ic_m": 30,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   }
+  },
+  "50": {
+   "nullM": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 2,
+    "dn_place": 2,
+    "dn_ic_m": 5
+   },
+   "nullS": {
+    "n": 40,
+    "up_place": 1,
+    "up_ic_m": 0,
+    "dn_place": 1,
+    "dn_ic_m": 2
+   },
+   "order": {
+    "n": 30,
+    "up_place": 28,
+    "up_ic_m": 30,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   }
+  },
+  "125": {
+   "nullM": {
+    "n": 40,
+    "up_place": 4,
+    "up_ic_m": 10,
+    "dn_place": 4,
+    "dn_ic_m": 6
+   },
+   "nullS": {
+    "n": 40,
+    "up_place": 2,
+    "up_ic_m": 6,
+    "dn_place": 4,
+    "dn_ic_m": 3
+   },
+   "order": {
+    "n": 30,
+    "up_place": 30,
+    "up_ic_m": 30,
+    "dn_place": 0,
+    "dn_ic_m": 0
+   }
+  }
+ }
+}
